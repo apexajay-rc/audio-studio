@@ -43,10 +43,10 @@ The extension accesses the selected tab's title, hostname, and audio stream afte
 Choose the closest available category for audio tools/productivity in the dashboard. Do not choose a category that implies a video/audio downloader if the available categories do not fit; describe the real tab-audio processing and recording functionality in the listing.
 
 ## Support URL
-Use the GitHub Issues page after the public repository has been created, or a monitored support email address.
+Use the project GitHub Issues page: https://github.com/apexajay-rc/audio-studio/issues.
 
 ## Privacy policy URL
 After enabling GitHub Pages from the repository's `/docs` folder, use:
-`https://apexajay-rc.github.io/universal-tab-audio-studio/privacy-policy.html`
+`https://apexajay-rc.github.io/audio-studio/privacy-policy.html`
 
-This URL is a proposed URL and will not work until the repository exists and GitHub Pages is enabled.
+This is the expected project-site URL when GitHub Pages is enabled for this repository with the /docs folder as the publishing source. Verify that the page loads publicly before submitting it to any extension store.

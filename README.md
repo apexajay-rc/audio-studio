@@ -4,7 +4,7 @@ A source-independent Chromium Manifest V3 extension that captures the audio outp
 
 ## Install
 
-1. Download and extract `universal-tab-audio-studio.zip`.
+1. Download the `universal-tab-audio-studio-v1.0.2.zip` asset from the GitHub v1.0.2 Release and extract it.
 2. Open `chrome://extensions` in Chrome, Edge or Brave.
 3. Enable **Developer mode**.
 4. Click **Load unpacked**.
@@ -111,3 +111,8 @@ If `getUserMedia()` still fails, the Studio now displays the DOMException name
 and the browser's tab-capture status when available. The message explicitly
 does not assume that every capture failure is caused by DRM.
 
+
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
